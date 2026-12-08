@@ -13,7 +13,7 @@ images:
     tag: "3.5.0@sha256:963e56e93ee970ee2d1c88fe32664d274259e3b21ade20c3a87f98a30f410290"
   postgres_upgrade_image:
     repository: ghcr.io/truenas/containers/postgres-upgrade
-    tag: "1.3.0@sha256:6a8e33ab866363b89c778d44970519389fa9b164a6f3898b70d2fe827aefff61"
+    tag: "1.3.1@sha256:85ac9af72699ed1731fb63292b536c21a746f3a21d90bb6d24e34f4345a38769"
 
 consts:
   asigra_container_name: dssystem
