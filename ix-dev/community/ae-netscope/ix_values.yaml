@@ -13,7 +13,7 @@ images:
     tag: "18.7-trixie@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328"
   postgres_upgrade_image:
     repository: ghcr.io/truenas/containers/postgres-upgrade
-    tag: "1.3.0@sha256:d7a8ebc0ce6b635de24af34560bac3592ddba7be4e815ce48a4de42e000ce40c"
+    tag: "1.3.1@sha256:6bf84ccc445d36adcbdf5d24e579e9f99d52b91aa7ba5f5d115842a662fff0ba"
 
 consts:
   ae_netscope_container_name: ae-netscope
